@@ -1,0 +1,7 @@
+# Keep private keys and Terraform secrets out of the repo
+*.pem
+*.key
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
